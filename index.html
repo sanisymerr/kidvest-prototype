@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кидвест · Кликабельный прототип</title>
+<link rel="stylesheet" href="style.css">
+<script src="prototype.js" defer></script>
+</head>
+<body>
+<main>
+  <div class="viewer">
+    <div class="phone-wrap"><div id="phone" class="phone" tabindex="-1" aria-label="Кидвест"></div></div>
+    <aside class="guide" aria-label="Условия проверки">
+      <h1>Кидвест</h1>
+      <p>Кликабельный прототип семейного приложения</p>
+      <label for="scenario">Условия проверки</label>
+      <select id="scenario">
+        <option value="active">Активная подписка</option>
+        <option value="none">Нет подписки</option>
+        <option value="expired">Подписка истекла</option>
+        <option value="expire-on-access">Подписка истекает при открытии раздела</option>
+        <option value="payment-error">Оплата отклонена</option>
+        <option value="linked">Ребёнок уже подключён</option>
+        <option value="low-balance">Недостаточно баллов</option>
+        <option value="offline">Сбой при входе</option>
+        <option value="offline-save">Сбой при сохранении задачи</option>
+      </select>
+      <button id="restart" class="restart">Начать заново</button>
+      <details>
+        <summary>Как проверить обе роли</summary>
+        <ol>
+          <li>У родителя откройте «Личный кабинет» → «Дети» → «Создать ссылку» и скопируйте её.</li>
+          <li>В меню нажмите «Выбор роли». Выберите ребёнка, вставьте ссылку и отправьте задачу на проверку.</li>
+          <li>Смените роль в меню. В «Отслеживании задач» подтвердите результат или верните задачу.</li>
+          <li>Вернитесь в роль ребёнка. В «Моих задачах» откройте отправленную задачу и нажмите «Проверить ответ родителя».</li>
+        </ol>
+        <p class="demo">Для входа ребёнком в новом сеансе можно ввести <code>kidvest.local/join/ART8</code>.</p>
+      </details>
+      <p class="demo">Учебный сеанс. Оплата и геоданные демонстрационные.</p>
+      <div id="announcement" class="visually-hidden" aria-live="polite"></div>
+    </aside>
+  </div>
+</main>
+</body>
+</html>
