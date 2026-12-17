@@ -162,6 +162,7 @@ function go(page,animation='slide',replace=false){
    return openDialog('P04');
   }
   if(state.page!=='P02')returnTo('P02');
+  else render();
   announce('Для этого раздела нужна подписка.');
   return;
  }
